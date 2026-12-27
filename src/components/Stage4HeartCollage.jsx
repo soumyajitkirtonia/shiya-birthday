@@ -709,7 +709,7 @@ export default function Stage4HeartCollage({ onReplay, onAnimatingChange }) {
               className="max-w-lg max-h-[82dvh] p-2 sm:p-3 bg-[#fffdf9] rounded-xl shadow-2xl border border-pink-200/80 flex items-center justify-center"
             >
               <img
-                src={activePhotos[previewIdx].src}
+                src={getDisplayPhotoSrc(activePhotos[previewIdx].src)}
                 alt="Shiya"
                 className="max-h-[77dvh] w-auto max-w-full object-contain rounded-lg"
               />

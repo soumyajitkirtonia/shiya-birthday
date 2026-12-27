@@ -51,7 +51,7 @@ class BirthdayAudioController {
     this.notify();
 
     if (!this.audioElement && !this.customAudioFailed) {
-      const audio = new Audio('/music/birthday.mp3');
+      const audio = new Audio(`${import.meta.env.BASE_URL}music/birthday.mp3`);
       audio.loop = true;
       audio.volume = 0.4;
 

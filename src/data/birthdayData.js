@@ -23,40 +23,40 @@ export const birthdayData = {
   // Harmoniously paired across 10 spreads (no duplicate poses or consecutive same outfits)
   photos: [
     // Spread 1: Golden warm indoor glow
-    { id: 1, src: "/images/photo1.jpg" },
-    { id: 2, src: "/images/photo2.jpg" },
+    { id: 1, src: `${import.meta.env.BASE_URL}images/photo1.jpg` },
+    { id: 2, src: `${import.meta.env.BASE_URL}images/photo2.jpg` },
     // Spread 2: Breezy blues & open fields
-    { id: 3, src: "/images/photo3.jpg" },
-    { id: 4, src: "/images/photo4.jpg" },
+    { id: 3, src: `${import.meta.env.BASE_URL}images/photo3.jpg` },
+    { id: 4, src: `${import.meta.env.BASE_URL}images/photo4.jpg` },
     // Spread 3: Blush curtains & graceful ivory
-    { id: 5, src: "/images/photo5.jpg" },
+    { id: 5, src: `${import.meta.env.BASE_URL}images/photo5.jpg` },
     {
       id: 6,
-      src: "/images/photo6.jpg",
+      src: `${import.meta.env.BASE_URL}images/photo6.jpg`,
       pageCropClass: "object-[50%_82%] scale-[1.16] origin-[50%_78%]",
       thumbPosition: "50% 62%",
     },
     // Spread 4: Festive reds & sunlit greens
-    { id: 7, src: "/images/photo7.jpg" },
-    { id: 8, src: "/images/photo8.jpg" },
+    { id: 7, src: `${import.meta.env.BASE_URL}images/photo7.jpg` },
+    { id: 8, src: `${import.meta.env.BASE_URL}images/photo8.jpg` },
     // Spread 5: Soft lavender & sky-blue serenity
-    { id: 9, src: "/images/photo9.jpg" },
-    { id: 10, src: "/images/photo10.jpg" },
+    { id: 9, src: `${import.meta.env.BASE_URL}images/photo9.jpg` },
+    { id: 10, src: `${import.meta.env.BASE_URL}images/photo10.jpg` },
     // Spread 6: Emerald & warm teal contrast
-    { id: 11, src: "/images/photo11.jpg" },
-    { id: 12, src: "/images/photo12.jpg" },
+    { id: 11, src: `${import.meta.env.BASE_URL}images/photo11.jpg` },
+    { id: 12, src: `${import.meta.env.BASE_URL}images/photo12.jpg` },
     // Spread 7: Cream sarees & classical grace
-    { id: 13, src: "/images/photo13.jpg" },
-    { id: 14, src: "/images/photo14.jpg" },
+    { id: 13, src: `${import.meta.env.BASE_URL}images/photo13.jpg` },
+    { id: 14, src: `${import.meta.env.BASE_URL}images/photo14.jpg` },
     // Spread 8: Plum & vibrant purple hues
-    { id: 15, src: "/images/photo15.jpg" },
-    { id: 16, src: "/images/photo16.jpg" },
+    { id: 15, src: `${import.meta.env.BASE_URL}images/photo15.jpg` },
+    { id: 16, src: `${import.meta.env.BASE_URL}images/photo16.jpg` },
     // Spread 9: Dusk sky & lakeside blues
-    { id: 17, src: "/images/photo17.jpg" },
-    { id: 18, src: "/images/photo18.jpg" },
+    { id: 17, src: `${import.meta.env.BASE_URL}images/photo17.jpg` },
+    { id: 18, src: `${import.meta.env.BASE_URL}images/photo18.jpg` },
     // Spread 10: Misty waters & golden sunshine finale
-    { id: 19, src: "/images/photo19.jpg" },
-    { id: 20, src: "/images/photo20.jpg" },
+    { id: 19, src: `${import.meta.env.BASE_URL}images/photo19.jpg` },
+    { id: 20, src: `${import.meta.env.BASE_URL}images/photo20.jpg` },
   ],
 
   // Stage 3: 3D Flip-Book Cover & Pure Birthday Wish Messages (10 spreads)
